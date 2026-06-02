@@ -60,7 +60,7 @@ export default function Step5Tasks({
 
           return (
             <div key={category.id} className="space-y-3">
-              <h3 className="category-header text-sm font-semibold text-muted-foreground uppercase tracking-wide">
+              <h3 className="category-header text-sm font-semibold text-foreground/70 uppercase tracking-wide">
                 {category.title}
               </h3>
               <div className="space-y-2">
